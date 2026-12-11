@@ -6,7 +6,7 @@ O trabalho foi desenvolvido no contexto da disciplina **Princípios e Técnicas 
 
 ---
 
-## 📚 Contexto Acadêmico
+## Contexto Acadêmico
 
 - **Instituição:** Universidade Federal de Pernambuco – Centro de Informática  
 - **Disciplina:** Princípios e Técnicas da Análise Estatística Experimental  
@@ -14,7 +14,7 @@ O trabalho foi desenvolvido no contexto da disciplina **Princípios e Técnicas 
 - **Ano:** 2022  
 - **Professora:** Renata Maria Cardoso Rodrigues De Souza  
 
-### 👨‍🎓 Autores
+### Autores
 - Clemerson Oliveira da Silva Menezes  
 - Ícaro Josias Ferreira Paiva  
 - Ítalo Alves Carneiro  
@@ -22,7 +22,7 @@ O trabalho foi desenvolvido no contexto da disciplina **Princípios e Técnicas 
 
 ---
 
-## 🎯 Objetivos
+## Objetivos
 
 ### Objetivo Geral
 Analisar de forma eficiente as planilhas orçamentárias do BNDES para identificar possíveis indícios de fraude na saída de capital.
@@ -32,7 +32,7 @@ Verificar, por meio do **Teste Qui-Quadrado**, se os dados de desembolsos do BND
 
 ---
 
-## 🧠 Fundamentação Teórica
+## Fundamentação Teórica
 
 O trabalho se baseia em três pilares principais:
 
@@ -47,7 +47,7 @@ São explorados:
 
 ---
 
-## 📊 Base de Dados
+## Base de Dados
 
 - **Fonte:** Sistema BNDES – Desembolsos Mensais (2020)
 - **Total de registros:** 111.579
@@ -61,7 +61,7 @@ Os dados não possuem valores ausentes e apresentam forte assimetria, caracterí
 
 ---
 
-## ⚙️ Metodologia
+## Metodologia
 
 - Linguagem utilizada: **Python**
 - Ambiente: **Google Colab**
@@ -78,7 +78,7 @@ Para cada setor foram aplicados:
 
 ---
 
-## 📈 Resultados
+## Resultados
 
 Os resultados indicam que, para todos os setores analisados na **região Nordeste**, **não houve evidências estatísticas suficientes para rejeitar a hipótese nula**, ou seja:
 
@@ -90,15 +90,15 @@ Os resultados indicam que, para todos os setores analisados na **região Nordest
 
 ---
 
-## 🔗 Código e Reprodutibilidade
+## Código e Reprodutibilidade
 
 O código utilizado para a análise está disponível no Google Colab:
 
-👉 https://colab.research.google.com/drive/18jcp1bZQ8LDiIVPsG2aRQ88CtsF981Y2
+https://colab.research.google.com/drive/18jcp1bZQ8LDiIVPsG2aRQ88CtsF981Y2
 
 ---
 
-## 📌 Observações Importantes
+## Observações Importantes
 
 - A Lei de Benford não se aplica a dados artificiais, identificadores ou valores com limites fixos.
 - O método deve ser utilizado como **ferramenta auxiliar** em auditorias e análises de fraude.
@@ -106,7 +106,7 @@ O código utilizado para a análise está disponível no Google Colab:
 
 ---
 
-## 📖 Referências
+## Referências
 
 Principais autores e trabalhos utilizados:
 - Benford, F. (1938)
@@ -118,6 +118,6 @@ A lista completa de referências encontra-se no relatório do projeto.
 
 ---
 
-## 🏷️ Palavras-chave
+## Palavras-chave
 
 `Lei de Benford` · `Teste Qui-Quadrado` · `Análise de Fraudes` · `Auditoria Estatística` · `BNDES` · `Python` · `Ciência de Dados`
